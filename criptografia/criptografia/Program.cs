@@ -42,7 +42,6 @@ namespace criptografia
                 Console.Clear();
             }
         }
-
     }
 }
 

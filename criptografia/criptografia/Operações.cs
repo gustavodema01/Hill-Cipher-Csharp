@@ -134,7 +134,7 @@ namespace criptografia
                     {
                         int[,] sub = Matrizes.Submatriz(chave, i, j);
                         int det = (sub[0, 0] * sub[1, 1]) - (sub[0, 1] * sub[1, 0]);
-                        cofator[i, j] = (int)Math.Pow(-1, i + j) * det;
+                        cofator[j, i] = (int)Math.Pow(-1, i + j) * det;
                     }
                 }
             }
