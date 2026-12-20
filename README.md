@@ -108,5 +108,6 @@ ficam no `Program.cs` e, por isso, não aparecem nos diagramas.
 
 ## 📚 Status
 - ✅ `main` — versão procedural concluída
-- ✅ UML do projeto refatorado — concluído
-- 🚧 `refactor/poo` — implementação orientada a objetos em desenvolvimento
+- ✅ `refactor/poo` — versão orientada a objetos concluída
+- ✅ UML do projeto (domínio, serviços e exceções) — concluído
+- 🚧 `refactor/arquitetura-hill` — reestruturação das classes conforme o UML em desenvolvimento
