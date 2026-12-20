@@ -43,6 +43,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Domain\AritmeticaModular.cs" />
     <Compile Include="Matrizes.cs" />
     <Compile Include="TelaMenu.cs" />
     <Compile Include="Operações.cs" />
